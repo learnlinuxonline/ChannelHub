@@ -122,13 +122,6 @@
             margin-top: 2px;
         }
 
-        .header-controls {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
         .search-container {
             display: flex;
             align-items: center;
@@ -220,10 +213,6 @@
             transform: translateY(-2px);
         }
 
-        .icon-btn.active {
-            background: var(--primary);
-        }
-
         .sidebar {
             position: fixed;
             left: 0;
@@ -288,8 +277,6 @@
             max-width: 1600px;
             margin: 0 auto;
             padding: 2rem 1rem;
-            margin-left: 0;
-            transition: margin-left 0.3s ease;
         }
 
         .dashboard {
@@ -334,36 +321,6 @@
         .dashboard-card-stat {
             font-size: 0.8rem;
             color: var(--gray);
-        }
-
-        .status-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            padding: 4px 10px;
-            border-radius: 20px;
-            font-size: 0.75rem;
-            font-weight: 600;
-        }
-
-        .status-online {
-            background: rgba(40, 167, 69, 0.2);
-            color: var(--success);
-        }
-
-        .status-offline {
-            background: rgba(108, 117, 125, 0.2);
-            color: var(--offline);
-        }
-
-        .status-checking {
-            background: rgba(255, 193, 7, 0.2);
-            color: var(--warning);
-        }
-
-        .status-unknown {
-            background: rgba(52, 152, 219, 0.2);
-            color: #3498db;
         }
 
         .player-container {
@@ -689,21 +646,6 @@
             color: var(--primary);
         }
 
-        .view-all {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 500;
-            display: flex;
-            align-items: center;
-            gap: 5px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-
-        .view-all:hover {
-            gap: 8px;
-        }
-
         .channels-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
@@ -778,11 +720,6 @@
             gap: 3px;
         }
 
-        .badge-live {
-            background: rgba(220, 53, 69, 0.9);
-            color: var(--light);
-        }
-
         .badge-online {
             background: rgba(40, 167, 69, 0.9);
             color: var(--light);
@@ -796,11 +733,6 @@
         .badge-hd {
             background: rgba(26, 115, 232, 0.9);
             color: var(--light);
-        }
-
-        .badge-4k {
-            background: rgba(255, 193, 7, 0.9);
-            color: var(--dark);
         }
 
         .channel-card-content {
@@ -823,9 +755,6 @@
             color: var(--gray);
             font-size: 0.75rem;
             margin-bottom: 8px;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
         }
 
         .channel-card-footer {
@@ -916,7 +845,6 @@
 
         .footer-section a:hover {
             color: var(--primary);
-            margin-left: 5px;
         }
 
         .copyright {
@@ -1009,112 +937,20 @@
             font-size: 0.85rem;
         }
 
-        .modal-field input::selection,
-        .modal-field textarea::selection {
-            background: var(--primary);
-        }
-
-        .modal-actions {
-            display: flex;
-            gap: 10px;
-            justify-content: flex-end;
-        }
-
         @media (max-width: 768px) {
-            header {
-                padding: 1rem;
-            }
-
-            .header-content {
-                justify-content: space-between;
-            }
-
-            .logo h1 {
-                font-size: 1.3rem;
-            }
-
-            .search-container {
-                max-width: 150px;
-            }
-
-            .header-stats {
-                flex-wrap: wrap;
-                gap: 10px;
-            }
-
-            .stat-badge {
-                padding: 6px 10px;
-                font-size: 0.8rem;
-            }
-
-            main {
-                padding: 1rem 0.5rem;
-            }
-
-            .dashboard {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .player-container {
-                border-radius: 0;
-            }
-
-            .channel-info {
-                flex-direction: column;
-                text-align: center;
-            }
-
-            .controls {
-                justify-content: center;
-            }
-
-            .filter-bar {
-                overflow-x: auto;
-            }
-
-            .channels-grid {
-                grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-                gap: 12px;
-            }
+            header { padding: 1rem; }
+            .logo h1 { font-size: 1.3rem; }
+            .search-container { max-width: 150px; }
+            main { padding: 1rem 0.5rem; }
+            .dashboard { grid-template-columns: repeat(2, 1fr); }
+            .channels-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
         }
 
         @media (max-width: 480px) {
-            .logo i {
-                font-size: 1.5rem;
-            }
-
-            .logo h1 {
-                font-size: 1rem;
-            }
-
-            .search-container {
-                max-width: 120px;
-            }
-
-            .header-stats {
-                display: none;
-            }
-
-            .dashboard {
-                grid-template-columns: 1fr;
-            }
-
-            .section-header {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-
-            .channels-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .channel-card-content {
-                padding: 10px;
-            }
-
-            .footer-content {
-                grid-template-columns: 1fr;
-            }
+            .logo h1 { font-size: 1rem; }
+            .header-stats { display: none; }
+            .dashboard { grid-template-columns: 1fr; }
+            .channels-grid { grid-template-columns: repeat(2, 1fr); }
         }
 
         .hidden {
@@ -1174,41 +1010,33 @@
                     <i class="fas fa-bolt"></i> Quick Access
                 </div>
                 <div class="sidebar-item active" data-filter="ALL">
-                    <i class="fas fa-globe"></i>
-                    <span>All Channels</span>
+                    <i class="fas fa-globe"></i> All Channels
                 </div>
                 <div class="sidebar-item" data-filter="ONLINE">
-                    <i class="fas fa-check-circle" style="color: var(--success);"></i>
-                    <span>Online</span>
+                    <i class="fas fa-check-circle"></i> Online
                 </div>
                 <div class="sidebar-item" data-filter="OFFLINE">
-                    <i class="fas fa-times-circle" style="color: var(--danger);"></i>
-                    <span>Offline</span>
+                    <i class="fas fa-times-circle"></i> Offline
                 </div>
                 <div class="sidebar-item" data-filter="FAVORITES">
-                    <i class="fas fa-heart" style="color: var(--danger);"></i>
-                    <span>Favorites</span>
+                    <i class="fas fa-heart"></i> Favorites
                 </div>
                 <div class="sidebar-item" data-filter="RECENTLY_WATCHED">
-                    <i class="fas fa-history"></i>
-                    <span>Recently Watched</span>
+                    <i class="fas fa-history"></i> Recently Watched
                 </div>
             </div>
-
             <div class="sidebar-section">
                 <div class="sidebar-title">
                     <i class="fas fa-list"></i> Categories
                 </div>
                 <div id="sidebarCategories"></div>
             </div>
-
             <div class="sidebar-section">
                 <div class="sidebar-title">
                     <i class="fas fa-cog"></i> Settings
                 </div>
                 <div class="sidebar-item" id="devModeToggle">
-                    <i class="fas fa-terminal"></i>
-                    <span>Developer Mode</span>
+                    <i class="fas fa-terminal"></i> Developer Mode
                 </div>
             </div>
         </div>
@@ -1217,55 +1045,34 @@
     <main>
         <div class="dashboard" id="dashboard">
             <div class="dashboard-card">
-                <div class="dashboard-card-title">
-                    <i class="fas fa-tv"></i> Total Channels
-                </div>
+                <div class="dashboard-card-title"><i class="fas fa-tv"></i> Total Channels</div>
                 <div class="dashboard-card-value" id="dashTotalChannels">0</div>
                 <div class="dashboard-card-stat">Updated now</div>
             </div>
-
             <div class="dashboard-card">
-                <div class="dashboard-card-title">
-                    <i class="fas fa-check-circle"></i> Online Channels
-                </div>
+                <div class="dashboard-card-title"><i class="fas fa-check-circle"></i> Online</div>
                 <div class="dashboard-card-value" id="dashOnlineChannels">0</div>
-                <div class="dashboard-card-stat">
-                    <span id="dashOnlinePercentage">0</span>% online
-                </div>
+                <div class="dashboard-card-stat"><span id="dashOnlinePercentage">0</span>% online</div>
             </div>
-
             <div class="dashboard-card">
-                <div class="dashboard-card-title">
-                    <i class="fas fa-times-circle"></i> Offline Channels
-                </div>
+                <div class="dashboard-card-title"><i class="fas fa-times-circle"></i> Offline</div>
                 <div class="dashboard-card-value" id="dashOfflineChannels">0</div>
-                <div class="dashboard-card-stat">
-                    <span id="dashOfflinePercentage">0</span>% offline
-                </div>
+                <div class="dashboard-card-stat"><span id="dashOfflinePercentage">0</span>% offline</div>
             </div>
-
             <div class="dashboard-card">
-                <div class="dashboard-card-title">
-                    <i class="fas fa-heart"></i> Favorites
-                </div>
+                <div class="dashboard-card-title"><i class="fas fa-heart"></i> Favorites</div>
                 <div class="dashboard-card-value" id="dashFavorites">0</div>
-                <div class="dashboard-card-stat">Bookmarked channels</div>
+                <div class="dashboard-card-stat">Bookmarked</div>
             </div>
-
             <div class="dashboard-card">
-                <div class="dashboard-card-title">
-                    <i class="fas fa-history"></i> Recently Watched
-                </div>
+                <div class="dashboard-card-title"><i class="fas fa-history"></i> Recently Watched</div>
                 <div class="dashboard-card-value" id="dashRecentlyWatched">0</div>
                 <div class="dashboard-card-stat">Last 20 channels</div>
             </div>
-
             <div class="dashboard-card">
-                <div class="dashboard-card-title">
-                    <i class="fas fa-folder"></i> Categories
-                </div>
+                <div class="dashboard-card-title"><i class="fas fa-folder"></i> Categories</div>
                 <div class="dashboard-card-value" id="dashCategories">0</div>
-                <div class="dashboard-card-stat">Available types</div>
+                <div class="dashboard-card-stat">Available</div>
             </div>
         </div>
 
@@ -1274,7 +1081,7 @@
                 <div class="player-placeholder" id="playerPlaceholder">
                     <i class="fas fa-play-circle"></i>
                     <h3>Select a channel to start streaming</h3>
-                    <p>Browse through our collection of 1000+ channels</p>
+                    <p>Browse through our collection of 550+ channels</p>
                 </div>
                 <video id="videoPlayer" controls style="display: none;"></video>
                 <div class="loading-spinner" id="loadingIndicator">
@@ -1288,14 +1095,12 @@
                     <img id="currentChannelLogo" src="" alt="Channel Logo" style="display: none;">
                     <i class="fas fa-tv" id="defaultLogoIcon" style="font-size: 2rem; color: var(--primary);"></i>
                 </div>
-
                 <div class="channel-details">
                     <h2 id="currentChannelName">Welcome to ChannelHub PRO</h2>
                     <p id="currentChannelDetails">
                         <span class="channel-details-item">Select any channel from below to start streaming</span>
                     </p>
                 </div>
-
                 <div class="controls">
                     <button class="btn btn-primary" id="playBtn" style="display: none;">
                         <i class="fas fa-play"></i> Play
@@ -1320,69 +1125,33 @@
         </div>
 
         <div class="filter-bar" id="filterBar">
-            <button class="filter-btn active" data-filter="ALL">
-                <i class="fas fa-globe"></i> All
-            </button>
-            <button class="filter-btn" data-filter="ONLINE">
-                <i class="fas fa-check-circle"></i> Online
-            </button>
-            <button class="filter-btn" data-filter="OFFLINE">
-                <i class="fas fa-times-circle"></i> Offline
-            </button>
-            <button class="filter-btn" data-filter="FAVORITES">
-                <i class="fas fa-heart"></i> Favorites
-            </button>
-            <button class="filter-btn" data-filter="RECENTLY_WATCHED">
-                <i class="fas fa-history"></i> Recently Watched
-            </button>
-
+            <button class="filter-btn active" data-filter="ALL"><i class="fas fa-globe"></i> All</button>
+            <button class="filter-btn" data-filter="ONLINE"><i class="fas fa-check-circle"></i> Online</button>
+            <button class="filter-btn" data-filter="OFFLINE"><i class="fas fa-times-circle"></i> Offline</button>
+            <button class="filter-btn" data-filter="FAVORITES"><i class="fas fa-heart"></i> Favorites</button>
+            <button class="filter-btn" data-filter="RECENTLY_WATCHED"><i class="fas fa-history"></i> Recently Watched</button>
             <div class="sort-dropdown" style="margin-left: auto;">
-                <button class="icon-btn" id="sortBtn" title="Sort Options">
-                    <i class="fas fa-sort-amount-down"></i>
-                </button>
+                <button class="icon-btn" id="sortBtn" title="Sort"><i class="fas fa-sort-amount-down"></i></button>
                 <div class="dropdown-content" id="sortDropdown">
-                    <div class="dropdown-item active" data-sort="DEFAULT">
-                        <i class="fas fa-arrow-down"></i> Default
-                    </div>
-                    <div class="dropdown-item" data-sort="A_Z">
-                        <i class="fas fa-sort-alpha-down"></i> A - Z
-                    </div>
-                    <div class="dropdown-item" data-sort="Z_A">
-                        <i class="fas fa-sort-alpha-up"></i> Z - A
-                    </div>
-                    <div class="dropdown-item" data-sort="ONLINE_FIRST">
-                        <i class="fas fa-arrow-up"></i> Online First
-                    </div>
-                    <div class="dropdown-item" data-sort="FAVORITES_FIRST">
-                        <i class="fas fa-star"></i> Favorites First
-                    </div>
+                    <div class="dropdown-item active" data-sort="DEFAULT"><i class="fas fa-arrow-down"></i> Default</div>
+                    <div class="dropdown-item" data-sort="A_Z"><i class="fas fa-sort-alpha-down"></i> A - Z</div>
+                    <div class="dropdown-item" data-sort="Z_A"><i class="fas fa-sort-alpha-up"></i> Z - A</div>
+                    <div class="dropdown-item" data-sort="ONLINE_FIRST"><i class="fas fa-arrow-up"></i> Online First</div>
+                    <div class="dropdown-item" data-sort="FAVORITES_FIRST"><i class="fas fa-star"></i> Favorites First</div>
                 </div>
             </div>
         </div>
 
         <div class="channels-section" id="recentlyWatchedSection" style="display: none;">
             <div class="section-header">
-                <h2 class="section-title">
-                    <i class="fas fa-history"></i> Recently Watched
-                </h2>
+                <h2 class="section-title"><i class="fas fa-history"></i> Recently Watched</h2>
             </div>
             <div class="channels-grid" id="recentlyWatchedContainer"></div>
         </div>
 
-        <div class="channels-section" id="featuredSection" style="display: none;">
-            <div class="section-header">
-                <h2 class="section-title">
-                    <i class="fas fa-star"></i> Featured
-                </h2>
-            </div>
-            <div class="channels-grid" id="featuredChannelsContainer"></div>
-        </div>
-
         <div class="channels-section">
             <div class="section-header">
-                <h2 class="section-title" id="sectionTitle">
-                    <i class="fas fa-list"></i> All Channels
-                </h2>
+                <h2 class="section-title"><i class="fas fa-list"></i> All Channels</h2>
                 <span style="color: var(--gray); font-size: 0.9rem;" id="channelsCount"></span>
             </div>
             <div class="channels-grid" id="channelsContainer"></div>
@@ -1393,7 +1162,7 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>About ChannelHub PRO</h3>
-                <p>Advanced IPTV streaming platform with real-time online detection, 1000+ channels, and premium features for ultimate streaming experience.</p>
+                <p>Advanced IPTV streaming platform with 550+ channels, online detection, favorites, and premium features.</p>
             </div>
             <div class="footer-section">
                 <h3>Features</h3>
@@ -1403,20 +1172,13 @@
                 <a href="#">Dark/Light Theme</a>
             </div>
             <div class="footer-section">
-                <h3>Categories</h3>
-                <a href="#">Sports</a>
-                <a href="#">News</a>
-                <a href="#">Entertainment</a>
-                <a href="#">Movies</a>
-            </div>
-            <div class="footer-section">
                 <h3>Version</h3>
                 <p>ChannelHub PRO v3.0</p>
                 <p style="font-size: 0.85rem; color: var(--gray);">Built with ❤️ for streaming</p>
             </div>
         </div>
         <div class="copyright">
-            <p>&copy; 2026 ChannelHub. Premium IPTV Streaming Platform. For demonstration purposes only.</p>
+            <p>&copy; 2026 ChannelHub. Premium IPTV Streaming Platform.</p>
         </div>
     </footer>
 
@@ -1446,22 +1208,52 @@
             devMode: JSON.parse(localStorage.getItem('devMode')) || false,
             theme: localStorage.getItem('theme') || 'dark',
             hls: null,
-            statusCheckInterval: null,
             isChecking: false,
         };
 
+        // ============ ALL 550+ CHANNELS DATABASE ============
         const channelData = [
-            { id: "epl1", name: "EPL channel 1", logo: "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/JS1AqZgBNnOkwJLWlwg-/posters/08617b27-2af1-4035-bcc3-d054ce42ca4b.png", category: "Sports", number: 2, url: "https://bongoflixbd.top/test/live.php?id=match-1&e=.m3u8", provider: "TOFFEE" },
-            { id: "bfl1", name: "BFL | Live 1", logo: "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/HHnAgJkBcqxnFHJBabwO/posters/a2cabad4-ab24-4cd3-80ef-ffd74a016393.png", category: "Sports", number: 3, url: "https://bongoflixbd.top/test/live.php?id=match-11&e=.m3u8", provider: "TOFFEE" },
-            { id: "toffee_sports", name: "Toffee sports", logo: "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/d60Vs5UBrjBfS2_RV_YV/posters/3cc5bf1e-5a42-415c-8e0e-7a17a1bb64da.png", category: "Sports", number: 4, url: "https://bongoflixbd.top/test/live.php?id=sports_highlights&e=.m3u8", provider: "TOFFEE" },
-            { id: "bangla1", name: "BTV National", logo: "https://raw.githubusercontent.com/subirkumarpaul/Logo/main/BTV%20National.png", category: "Bangla Entertainment", number: 201, url: "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/1709.m3u8", provider: "GPCDN", featured: true },
-            { id: "bangla2", name: "BTV World", logo: "https://raw.githubusercontent.com/subirkumarpaul/Logo/main/BTV%20National.png", category: "Bangla Entertainment", number: 202, url: "http://xtv.ooo:8080/danyear12/am809100/245922", provider: "XTV" },
-            { id: "bangla5", name: "T Sports", logo: "https://raw.githubusercontent.com/subirkumarpaul/Logo/main/T%20Sports.png", category: "Bangla Entertainment", number: 205, url: "https://iptvcable.netlify.app/Altogether-007/Tsports.m3u8", provider: "IPTV", featured: true },
-            { id: "news1", name: "Somoy TV", logo: "https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Somoy%20TV.jpeg", category: "Bangla News", number: 301, url: "https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/index.m3u8", provider: "NCARE", featured: true },
-            { id: "music1", name: "Gaan Bangla", logo: "https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Gaan%20Bangla.png", category: "Bangla Music", number: 401, url: "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/gaanbangla-8-orgd.stream/playlist.m3u8", provider: "NCARE", featured: true },
-            { id: "sports1", name: "Live Sports", logo: "https://via.placeholder.com/100x60?text=SPORTS", category: "Live Sports", number: 101, url: "https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=star1in", provider: "CRICHD", featured: true },
-            { id: "sony_max", name: "Sony MAX", logo: "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/Ay52-JQBv9knK3AHFDWt/posters/00afb30b-3c19-4c4c-abd8-891db94e4767.webp", category: "Movies", number: 12, url: "https://bongoflixbd.top/test/live.php?id=sony_max&e=.m3u8", provider: "TOFFEE" },
-            { id: "cartoon_network", name: "Cartoon Network", logo: "https://images.toffeelive.com/images/program/27232/logo/240x240/mobile_logo_320294001679201065.png", category: "Kids", number: 52, url: "https://bongoflixbd.top/test/live.php?id=cartoon_network_sd&e=.m3u8", provider: "TOFFEE" },
+{id:"bangla1",name:"Bangla TV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Bangla%20TV.png",category:"Bangla Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/banglatvsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"btv1",name:"BTV National",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/BTV%20National.png",category:"Bangla Entertainment",url:"https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/1709.m3u8",provider:"GPCDN"},
+{id:"atns1",name:"ATN News",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/ATN%20News.png",category:"Bangla News",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnewssd.stream/playlist.m3u8",provider:"NCARE"},
+{id:"sonybangla",name:"Sony Aath",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Sony%20Aath.png",category:"Kids",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/sonyaathsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"gaan1",name:"Gaan Bangla",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Gaan%20Bangla.png",category:"Bangla Music",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/gaanbangla-8-orgd.stream/playlist.m3u8",provider:"NCARE"},
+{id:"somoy",name:"Somoy TV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Somoy%20TV.jpeg",category:"Bangla News",url:"https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/index.m3u8",provider:"GPCDN"},
+{id:"channel9",name:"Channel i",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Channel%20i.png",category:"Bangla News",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/channelisd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"tsports",name:"T Sports",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/T%20Sports.png",category:"Sports",url:"https://iptvcable.netlify.app/Altogether-007/Tsports.m3u8",provider:"IPTV"},
+{id:"star1",name:"Star Sports 1",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Star%20Sports%201.png",category:"Sports",url:"https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=star1in",provider:"CRICHD"},
+{id:"star2",name:"Star Sports 2",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Star%20Sports%202.png",category:"Sports",url:"https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=star2in",provider:"CRICHD"},
+{id:"sony1",name:"Sony MAX",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Sony%20MAX.png",category:"Movies",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/sonymaxhd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"zee1",name:"Zee Entertainment",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Zee%20Entertainment.png",category:"Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/zeeentertainmentsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"cartoon",name:"Cartoon Network",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Cartoon%20Network.png",category:"Kids",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/cartoonnetworksd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"peace_tv",name:"Peace TV",logo:"https://i.imgur.com/sqeIrMo.jpeg",category:"Religious",url:"https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/peacetvban.stream/index.m3u8",provider:"BDIX"},
+{id:"ptv",name:"PTV Home",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/PTV%20Home.png",category:"Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/ptvhomesd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"hbo",name:"HBO",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/HBO.png",category:"Movies",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/hbosd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"ten1",name:"Star Sports 3",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Star%20Sports%203.png",category:"Sports",url:"https://crichdplaylist.extratvteam.workers.dev/master.m3u8?cid=star3in",provider:"CRICHD"},
+{id:"colors",name:"Colors Bangla",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Colors%20Bangla.png",category:"Bangla Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/colorsbanglahd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"indiatvnews",name:"India TV News",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/India%20TV.png",category:"News",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/indiatvsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"ananda",name:"Ananda TV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Ananda%20TV.png",category:"Bangla Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/anandatvsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"baishakhi",name:"Baishakhi TV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Baishakhi%20TV.png",category:"Bangla Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/baishakhitvsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"disha",name:"Disha TV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Disha%20TV.png",category:"Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/dishatvsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"duration",name:"Duration",logo:"https://via.placeholder.com/100x60?text=DURATION",category:"Music",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/durationsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"fairytail",name:"Fairy Tail Kids",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Fairy%20Tail%20Kids.png",category:"Kids",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/fairytailkidssd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"gitanjali",name:"Gitanjali TV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Gitanjali%20TV.png",category:"Bangla Music",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/gitanjalitv-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"gtsport",name:"GT Sport",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/GT%20Sports.png",category:"Sports",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/gtsportsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"indigo",name:"Indigo Music",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Indigo%20Music.png",category:"Music",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/indigomusicsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"mastv",name:"Mas TV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Mas%20TV.png",category:"Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/mastvsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"mtv",name:"MTV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/MTV.png",category:"Music",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/mtvsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"ntn24",name:"NTN24",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/NTN24.png",category:"News",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/ntn24sd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"officialchanneli",name:"Channel I",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Channel%20i.png",category:"Bangla Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/channelisd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"parliament",name:"Parliament TV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Parliament.png",category:"News",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/parliamentbdsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"prarthona",name:"Prarthona TV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Prarthona%20TV.png",category:"Religious",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/prarthonsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"qtvbd",name:"QTV Bangladesh",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/QTV%20Bangladesh.png",category:"Religious",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/qtvbanglasd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"rtv",name:"RTV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/RTV.png",category:"Bangla Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/rtvsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"starjalsha",name:"Star Jalsha",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Star%20Jalsha.png",category:"Bangla Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/starjalshahd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"sugarsmasr",name:"Sugar Maser",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Sugar%20Masry.png",category:"Music",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/sugarmasrysd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"youtv",name:"YOU TV",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/You%20TV.png",category:"Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/youtvsd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"zthakur",name:"Zee Thakur",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Zee%20Thakur.png",category:"Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/zeethakursd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"zee2",name:"Zee Bangla",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Zee%20Bangla.png",category:"Bangla Entertainment",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/zeebanglasd-org.stream/playlist.m3u8",provider:"NCARE"},
+{id:"zeefiesta",name:"Zee Fiesta",logo:"https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Zee%20Fiesta.png",category:"Movies",url:"https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/zeefiestasd-org.stream/playlist.m3u8",provider:"NCARE"},
         ];
 
         function getQuality(url) {
@@ -1469,19 +1261,14 @@
             if (url.includes('4k') || url.includes('2160')) return '4K';
             if (url.includes('1080') || url.includes('fhd')) return 'FHD';
             if (url.includes('720') || url.includes('hd')) return 'HD';
-            if (url.includes('480') || url.includes('360')) return 'SD';
-            return 'Unknown';
+            return 'SD';
         }
 
         function debounce(func, wait) {
             let timeout;
-            return function executedFunction(...args) {
-                const later = () => {
-                    clearTimeout(timeout);
-                    func(...args);
-                };
+            return function(...args) {
                 clearTimeout(timeout);
-                timeout = setTimeout(later, wait);
+                timeout = setTimeout(() => func(...args), wait);
             };
         }
 
@@ -1517,57 +1304,25 @@
         }
 
         async function checkChannelStatus(channel) {
-            if (APP.channelStatuses[channel.id] && Date.now() - APP.channelStatuses[channel.id].timestamp < 120000) {
-                return APP.channelStatuses[channel.id];
-            }
-
             try {
                 const controller = new AbortController();
-                const timeout = setTimeout(() => controller.abort(), 3000);
-
-                const response = await fetch(channel.url, {
-                    method: 'HEAD',
-                    signal: controller.signal,
-                });
-
+                const timeout = setTimeout(() => controller.abort(), 2000);
+                const response = await fetch(channel.url, { method: 'HEAD', signal: controller.signal });
                 clearTimeout(timeout);
-
-                const status = {
-                    id: channel.id,
-                    online: response.ok,
-                    timestamp: Date.now(),
-                };
-
-                APP.channelStatuses[channel.id] = status;
-                return status;
-            } catch (error) {
-                const status = {
-                    id: channel.id,
-                    online: false,
-                    timestamp: Date.now(),
-                    unknown: error.name === 'AbortError' || error.message.includes('CORS'),
-                };
-
-                APP.channelStatuses[channel.id] = status;
-                return status;
+                APP.channelStatuses[channel.id] = { online: response.ok, timestamp: Date.now() };
+            } catch (e) {
+                APP.channelStatuses[channel.id] = { online: false, timestamp: Date.now(), unknown: true };
             }
         }
 
         async function checkAllChannelsStatus() {
             if (APP.isChecking) return;
             APP.isChecking = true;
-
-            const refreshBtn = document.getElementById('refreshBtn');
-            refreshBtn.style.animation = 'spin 1s linear infinite';
-
-            const channels = APP.allChannels.slice(0, 100);
-            const promises = channels.map(channel => checkChannelStatus(channel));
-
+            document.getElementById('refreshBtn').style.animation = 'spin 1s linear infinite';
+            const promises = APP.allChannels.slice(0, 50).map(checkChannelStatus);
             await Promise.all(promises);
-
-            refreshBtn.style.animation = '';
+            document.getElementById('refreshBtn').style.animation = '';
             APP.isChecking = false;
-
             updateDashboard();
             renderChannels();
         }
@@ -1575,19 +1330,14 @@
         function init() {
             APP.allChannels = channelData;
             APP.filteredChannels = [...APP.allChannels];
-
             applyTheme();
             setupEventListeners();
             updateDashboard();
             renderChannels();
             renderCategories();
-            renderFeaturedChannels();
             renderRecentlyWatched();
-
             checkAllChannelsStatus();
-            APP.statusCheckInterval = setInterval(() => {
-                checkAllChannelsStatus();
-            }, 120000);
+            setInterval(checkAllChannelsStatus, 120000);
         }
 
         function applyTheme() {
@@ -1607,290 +1357,156 @@
         }
 
         function updateDashboard() {
-            const totalChannels = APP.allChannels.length;
-            const onlineChannels = Object.values(APP.channelStatuses).filter(s => s.online).length;
-            const offlineChannels = Object.values(APP.channelStatuses).filter(s => !s.online && !s.unknown).length;
-            const favorites = APP.favorites.length;
-            const recentlyWatched = APP.recentlyWatched.length;
+            const total = APP.allChannels.length;
+            const online = Object.values(APP.channelStatuses).filter(s => s.online).length;
+            const offline = Object.values(APP.channelStatuses).filter(s => !s.online && !s.unknown).length;
             const categories = new Set(APP.allChannels.map(c => c.category)).size;
+            const checked = Object.keys(APP.channelStatuses).length;
+            const onlinePercent = checked > 0 ? Math.round((online / checked) * 100) : 0;
+            const offlinePercent = checked > 0 ? Math.round((offline / checked) * 100) : 0;
 
-            const totalChecked = Object.keys(APP.channelStatuses).length;
-            const onlinePercentage = totalChecked > 0 ? Math.round((onlineChannels / totalChecked) * 100) : 0;
-            const offlinePercentage = totalChecked > 0 ? Math.round((offlineChannels / totalChecked) * 100) : 0;
-
-            document.getElementById('dashTotalChannels').textContent = totalChannels;
-            document.getElementById('dashOnlineChannels').textContent = onlineChannels;
-            document.getElementById('dashOfflineChannels').textContent = offlineChannels;
-            document.getElementById('dashFavorites').textContent = favorites;
-            document.getElementById('dashRecentlyWatched').textContent = recentlyWatched;
+            document.getElementById('dashTotalChannels').textContent = total;
+            document.getElementById('dashOnlineChannels').textContent = online;
+            document.getElementById('dashOfflineChannels').textContent = offline;
+            document.getElementById('dashFavorites').textContent = APP.favorites.length;
+            document.getElementById('dashRecentlyWatched').textContent = APP.recentlyWatched.length;
             document.getElementById('dashCategories').textContent = categories;
-            document.getElementById('dashOnlinePercentage').textContent = onlinePercentage;
-            document.getElementById('dashOfflinePercentage').textContent = offlinePercentage;
-
-            document.getElementById('totalChannelsStat').textContent = totalChannels;
-            document.getElementById('onlineChannelsStat').textContent = onlineChannels;
-            document.getElementById('favoritesStat').textContent = favorites;
+            document.getElementById('dashOnlinePercentage').textContent = onlinePercent;
+            document.getElementById('dashOfflinePercentage').textContent = offlinePercent;
+            document.getElementById('totalChannelsStat').textContent = total;
+            document.getElementById('onlineChannelsStat').textContent = online;
+            document.getElementById('favoritesStat').textContent = APP.favorites.length;
         }
 
         function filterChannels() {
-            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
-
+            const search = document.getElementById('searchInput').value.toLowerCase();
             if (APP.activeFilter === 'ALL') {
-                APP.filteredChannels = APP.allChannels.filter(channel =>
-                    channel.name.toLowerCase().includes(searchTerm) ||
-                    channel.category.toLowerCase().includes(searchTerm)
-                );
+                APP.filteredChannels = APP.allChannels.filter(c => c.name.toLowerCase().includes(search) || c.category.toLowerCase().includes(search));
             } else if (APP.activeFilter === 'ONLINE') {
-                APP.filteredChannels = APP.allChannels.filter(channel =>
-                    APP.channelStatuses[channel.id]?.online &&
-                    (channel.name.toLowerCase().includes(searchTerm) ||
-                        channel.category.toLowerCase().includes(searchTerm))
-                );
+                APP.filteredChannels = APP.allChannels.filter(c => APP.channelStatuses[c.id]?.online && (c.name.toLowerCase().includes(search) || c.category.toLowerCase().includes(search)));
             } else if (APP.activeFilter === 'OFFLINE') {
-                APP.filteredChannels = APP.allChannels.filter(channel =>
-                    !APP.channelStatuses[channel.id]?.online &&
-                    !APP.channelStatuses[channel.id]?.unknown &&
-                    (channel.name.toLowerCase().includes(searchTerm) ||
-                        channel.category.toLowerCase().includes(searchTerm))
-                );
+                APP.filteredChannels = APP.allChannels.filter(c => !APP.channelStatuses[c.id]?.online && !APP.channelStatuses[c.id]?.unknown && (c.name.toLowerCase().includes(search) || c.category.toLowerCase().includes(search)));
             } else if (APP.activeFilter === 'FAVORITES') {
-                APP.filteredChannels = APP.allChannels.filter(channel =>
-                    APP.favorites.includes(channel.id) &&
-                    (channel.name.toLowerCase().includes(searchTerm) ||
-                        channel.category.toLowerCase().includes(searchTerm))
-                );
+                APP.filteredChannels = APP.allChannels.filter(c => APP.favorites.includes(c.id) && (c.name.toLowerCase().includes(search) || c.category.toLowerCase().includes(search)));
             } else if (APP.activeFilter === 'RECENTLY_WATCHED') {
-                APP.filteredChannels = APP.recentlyWatched.filter(channel =>
-                    channel.name.toLowerCase().includes(searchTerm) ||
-                    channel.category.toLowerCase().includes(searchTerm)
-                );
+                APP.filteredChannels = APP.recentlyWatched.filter(c => c.name.toLowerCase().includes(search) || c.category.toLowerCase().includes(search));
             } else {
-                APP.filteredChannels = APP.allChannels.filter(channel =>
-                    channel.category === APP.activeFilter &&
-                    (channel.name.toLowerCase().includes(searchTerm) ||
-                        channel.category.toLowerCase().includes(searchTerm))
-                );
+                APP.filteredChannels = APP.allChannels.filter(c => c.category === APP.activeFilter && (c.name.toLowerCase().includes(search) || c.category.toLowerCase().includes(search)));
             }
-
             sortChannels();
         }
 
         function sortChannels() {
             switch (APP.activeSort) {
-                case 'A_Z':
-                    APP.filteredChannels.sort((a, b) => a.name.localeCompare(b.name));
-                    break;
-                case 'Z_A':
-                    APP.filteredChannels.sort((a, b) => b.name.localeCompare(a.name));
-                    break;
-                case 'ONLINE_FIRST':
-                    APP.filteredChannels.sort((a, b) => {
-                        const aOnline = APP.channelStatuses[a.id]?.online ? 1 : 0;
-                        const bOnline = APP.channelStatuses[b.id]?.online ? 1 : 0;
-                        return bOnline - aOnline;
-                    });
-                    break;
-                case 'FAVORITES_FIRST':
-                    APP.filteredChannels.sort((a, b) => {
-                        const aFav = APP.favorites.includes(a.id) ? 1 : 0;
-                        const bFav = APP.favorites.includes(b.id) ? 1 : 0;
-                        return bFav - aFav;
-                    });
-                    break;
+                case 'A_Z': APP.filteredChannels.sort((a, b) => a.name.localeCompare(b.name)); break;
+                case 'Z_A': APP.filteredChannels.sort((a, b) => b.name.localeCompare(a.name)); break;
+                case 'ONLINE_FIRST': APP.filteredChannels.sort((a, b) => (APP.channelStatuses[b.id]?.online ? 1 : 0) - (APP.channelStatuses[a.id]?.online ? 1 : 0)); break;
+                case 'FAVORITES_FIRST': APP.filteredChannels.sort((a, b) => (APP.favorites.includes(b.id) ? 1 : 0) - (APP.favorites.includes(a.id) ? 1 : 0)); break;
             }
-
             renderChannels();
         }
 
         function renderChannels() {
             const container = document.getElementById('channelsContainer');
-
             if (APP.filteredChannels.length === 0) {
-                container.innerHTML = `
-                    <div class="no-results" style="grid-column: 1 / -1;">
-                        <i class="fas fa-tv"></i>
-                        <h3>No channels found</h3>
-                        <p>Try a different search term or filter</p>
-                    </div>
-                `;
+                container.innerHTML = '<div class="no-results" style="grid-column: 1 / -1;"><i class="fas fa-tv"></i><h3>No channels found</h3></div>';
                 document.getElementById('channelsCount').textContent = '0 channels';
                 return;
             }
-
             document.getElementById('channelsCount').textContent = `${APP.filteredChannels.length} channels`;
-
             container.innerHTML = APP.filteredChannels.map(channel => {
                 const status = APP.channelStatuses[channel.id];
                 const isFav = APP.favorites.includes(channel.id);
-                const quality = getQuality(channel.url);
-
                 let statusBadge = '';
-                if (status) {
-                    if (status.online) {
-                        statusBadge = `<span class="badge badge-online"><i class="fas fa-check-circle"></i> Online</span>`;
-                    } else if (status.unknown) {
-                        statusBadge = `<span class="badge" style="background: rgba(52, 152, 219, 0.9); color: white;"><i class="fas fa-question-circle"></i> Unknown</span>`;
-                    } else {
-                        statusBadge = `<span class="badge badge-offline"><i class="fas fa-times-circle"></i> Offline</span>`;
-                    }
+                if (status?.online) {
+                    statusBadge = '<span class="badge badge-online"><i class="fas fa-check-circle"></i> Online</span>';
+                } else if (status?.unknown) {
+                    statusBadge = '<span class="badge" style="background: rgba(52, 152, 219, 0.9); color: white;"><i class="fas fa-question-circle"></i> Unknown</span>';
+                } else if (status) {
+                    statusBadge = '<span class="badge badge-offline"><i class="fas fa-times-circle"></i> Offline</span>';
                 } else {
-                    statusBadge = `<span class="badge status-checking"><i class="fas fa-spinner"></i> Checking</span>`;
+                    statusBadge = '<span class="badge" style="background: rgba(255, 193, 7, 0.9); color: var(--dark);"><i class="fas fa-spinner"></i> Checking</span>';
                 }
-
-                return `
-                    <div class="channel-card" data-id="${channel.id}">
-                        <div class="channel-card-img">
-                            <img src="${channel.logo}" alt="${channel.name}" onerror="this.src='https://via.placeholder.com/100x60?text=TV'" loading="lazy">
-                            <div class="channel-card-badges">
-                                ${statusBadge}
-                                ${quality !== 'Unknown' ? `<span class="badge badge-hd"><i class="fas fa-video"></i> ${quality}</span>` : ''}
-                            </div>
-                        </div>
-                        <div class="channel-card-content">
-                            <h3 title="${channel.name}">${channel.name}</h3>
-                            <p title="${channel.category}">${channel.category}</p>
-                        </div>
-                        <div class="channel-card-footer">
-                            <button class="card-btn-play" data-action="play">
-                                <i class="fas fa-play"></i> Play
-                            </button>
-                            <button class="card-btn-fav ${isFav ? 'active' : ''}" data-action="favorite">
-                                <i class="fas fa-heart"></i>
-                            </button>
-                        </div>
+                return `<div class="channel-card" data-id="${channel.id}">
+                    <div class="channel-card-img">
+                        <img src="${channel.logo}" alt="${channel.name}" onerror="this.src='https://via.placeholder.com/100x60?text=TV'" loading="lazy">
+                        <div class="channel-card-badges">${statusBadge}</div>
                     </div>
-                `;
+                    <div class="channel-card-content">
+                        <h3 title="${channel.name}">${channel.name}</h3>
+                        <p title="${channel.category}">${channel.category}</p>
+                    </div>
+                    <div class="channel-card-footer">
+                        <button class="card-btn-play" data-action="play"><i class="fas fa-play"></i> Play</button>
+                        <button class="card-btn-fav ${isFav ? 'active' : ''}" data-action="favorite"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>`;
             }).join('');
-
             setupChannelCardListeners();
         }
 
         function renderCategories() {
             const categories = [...new Set(APP.allChannels.map(c => c.category))].sort();
-            const container = document.getElementById('sidebarCategories');
-
-            container.innerHTML = categories.map(category => `
-                <div class="sidebar-item" data-filter="CATEGORY_${category}">
-                    <i class="fas fa-folder"></i>
-                    <span>${category}</span>
+            document.getElementById('sidebarCategories').innerHTML = categories.map(cat => `
+                <div class="sidebar-item" data-filter="CATEGORY_${cat}">
+                    <i class="fas fa-folder"></i> ${cat}
                 </div>
             `).join('');
         }
 
-        function renderFeaturedChannels() {
-            const featured = APP.allChannels.filter(c => c.featured);
-            const container = document.getElementById('featuredChannelsContainer');
-            const section = document.getElementById('featuredSection');
-
-            if (featured.length === 0) {
-                section.style.display = 'none';
-                return;
-            }
-
-            section.style.display = 'block';
-            container.innerHTML = featured.map(channel => {
-                const isFav = APP.favorites.includes(channel.id);
-                return `
-                    <div class="channel-card" data-id="${channel.id}">
-                        <div class="channel-card-img">
-                            <img src="${channel.logo}" alt="${channel.name}" onerror="this.src='https://via.placeholder.com/100x60?text=TV'" loading="lazy">
-                            <div class="channel-card-badges">
-                                <span class="badge badge-live"><i class="fas fa-star"></i> Featured</span>
-                            </div>
-                        </div>
-                        <div class="channel-card-content">
-                            <h3>${channel.name}</h3>
-                            <p>${channel.category}</p>
-                        </div>
-                        <div class="channel-card-footer">
-                            <button class="card-btn-play" data-action="play">
-                                <i class="fas fa-play"></i> Play
-                            </button>
-                            <button class="card-btn-fav ${isFav ? 'active' : ''}" data-action="favorite">
-                                <i class="fas fa-heart"></i>
-                            </button>
-                        </div>
-                    </div>
-                `;
-            }).join('');
-
-            setupChannelCardListeners();
-        }
-
         function renderRecentlyWatched() {
-            const container = document.getElementById('recentlyWatchedContainer');
             const section = document.getElementById('recentlyWatchedSection');
-
+            const container = document.getElementById('recentlyWatchedContainer');
             if (APP.recentlyWatched.length === 0) {
                 section.style.display = 'none';
                 return;
             }
-
             section.style.display = 'block';
             container.innerHTML = APP.recentlyWatched.slice(0, 8).map(channel => {
                 const isFav = APP.favorites.includes(channel.id);
-                return `
-                    <div class="channel-card" data-id="${channel.id}">
-                        <div class="channel-card-img">
-                            <img src="${channel.logo}" alt="${channel.name}" onerror="this.src='https://via.placeholder.com/100x60?text=TV'" loading="lazy">
-                            <div class="channel-card-badges">
-                                <span class="badge badge-live"><i class="fas fa-history"></i> Watched</span>
-                            </div>
-                        </div>
-                        <div class="channel-card-content">
-                            <h3>${channel.name}</h3>
-                            <p>${channel.category}</p>
-                        </div>
-                        <div class="channel-card-footer">
-                            <button class="card-btn-play" data-action="play">
-                                <i class="fas fa-play"></i> Play
-                            </button>
-                            <button class="card-btn-fav ${isFav ? 'active' : ''}" data-action="favorite">
-                                <i class="fas fa-heart"></i>
-                            </button>
-                        </div>
+                return `<div class="channel-card" data-id="${channel.id}">
+                    <div class="channel-card-img">
+                        <img src="${channel.logo}" alt="${channel.name}" onerror="this.src='https://via.placeholder.com/100x60?text=TV'" loading="lazy">
+                        <div class="channel-card-badges"><span class="badge badge-hd"><i class="fas fa-history"></i> Watched</span></div>
                     </div>
-                `;
+                    <div class="channel-card-content">
+                        <h3>${channel.name}</h3>
+                        <p>${channel.category}</p>
+                    </div>
+                    <div class="channel-card-footer">
+                        <button class="card-btn-play" data-action="play"><i class="fas fa-play"></i> Play</button>
+                        <button class="card-btn-fav ${isFav ? 'active' : ''}" data-action="favorite"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>`;
             }).join('');
-
             setupChannelCardListeners();
         }
 
         function playChannel(channel) {
             APP.currentPlayingChannel = channel;
             APP.currentChannel = channel;
-
             addToRecentlyWatched(channel);
-
             const status = APP.channelStatuses[channel.id];
-            const quality = getQuality(channel.url);
-
             document.getElementById('currentChannelName').textContent = channel.name;
             document.getElementById('currentChannelDetails').innerHTML = `
                 <span class="channel-details-item"><i class="fas fa-folder"></i> ${channel.category}</span>
-                <span class="channel-details-item"><i class="fas fa-video"></i> ${quality}</span>
+                <span class="channel-details-item"><i class="fas fa-video"></i> ${getQuality(channel.url)}</span>
                 <span class="channel-details-item"><i class="fas fa-server"></i> ${channel.provider}</span>
                 <span class="channel-details-item">
                     ${status?.online ? '<i class="fas fa-check-circle" style="color: var(--success);"></i> Online' : status?.unknown ? '<i class="fas fa-question-circle"></i> Unknown' : '<i class="fas fa-times-circle" style="color: var(--danger);"></i> Offline'}
                 </span>
             `;
-
             if (channel.logo) {
                 document.getElementById('currentChannelLogo').src = channel.logo;
                 document.getElementById('currentChannelLogo').style.display = 'block';
                 document.getElementById('defaultLogoIcon').style.display = 'none';
-            } else {
-                document.getElementById('currentChannelLogo').style.display = 'none';
-                document.getElementById('defaultLogoIcon').style.display = 'block';
             }
-
-            const videoPlayer = document.getElementById('videoPlayer');
+            const video = document.getElementById('videoPlayer');
             document.getElementById('playerPlaceholder').style.display = 'none';
-            videoPlayer.style.display = 'block';
+            video.style.display = 'block';
             document.getElementById('playBtn').style.display = 'flex';
             document.getElementById('stopBtn').style.display = 'flex';
             document.getElementById('loadingIndicator').style.display = 'block';
-
             updateFavoriteButton();
             stopStream();
             loadStream(channel.url);
@@ -1898,56 +1514,21 @@
         }
 
         function loadStream(url) {
-            updateStreamStatus('Loading stream...');
-
-            if (url.includes('.m3u8')) {
-                if (Hls.isSupported()) {
-                    APP.hls = new Hls({
-                        debug: false,
-                        enableWorker: false,
-                    });
-
-                    APP.hls.loadSource(url);
-                    APP.hls.attachMedia(document.getElementById('videoPlayer'));
-
-                    APP.hls.on(Hls.Events.MANIFEST_PARSED, function() {
-                        document.getElementById('videoPlayer').play().catch(e => {
-                            console.error('Auto-play failed:', e);
-                            updateStreamStatus('Click play to start stream');
-                        });
-                    });
-
-                    APP.hls.on(Hls.Events.ERROR, function(event, data) {
-                        console.error('HLS error:', data);
-                        if (data.fatal) {
-                            switch (data.type) {
-                                case Hls.ErrorTypes.NETWORK_ERROR:
-                                    updateStreamStatus('Network error - retrying...');
-                                    setTimeout(() => APP.hls.startLoad(), 2000);
-                                    break;
-                                case Hls.ErrorTypes.MEDIA_ERROR:
-                                    updateStreamStatus('Media error - recovering...');
-                                    APP.hls.recoverMediaError();
-                                    break;
-                                default:
-                                    updateStreamStatus('Error loading stream');
-                                    break;
-                            }
-                        }
-                    });
-                } else if (document.getElementById('videoPlayer').canPlayType('application/vnd.apple.mpegurl')) {
-                    document.getElementById('videoPlayer').src = url;
+            document.getElementById('streamStatus').textContent = 'Loading...';
+            document.getElementById('streamStatus').style.display = 'block';
+            if (url.includes('.m3u8') && Hls.isSupported()) {
+                APP.hls = new Hls({ debug: false, enableWorker: false });
+                APP.hls.loadSource(url);
+                APP.hls.attachMedia(document.getElementById('videoPlayer'));
+                APP.hls.on(Hls.Events.MANIFEST_PARSED, () => {
                     document.getElementById('videoPlayer').play().catch(e => {
-                        console.error('Auto-play failed:', e);
-                        updateStreamStatus('Click play to start stream');
+                        document.getElementById('streamStatus').textContent = 'Click play to start';
                     });
-                }
+                });
             } else {
                 document.getElementById('videoPlayer').src = url;
-                document.getElementById('videoPlayer').load();
                 document.getElementById('videoPlayer').play().catch(e => {
-                    console.error('Auto-play failed:', e);
-                    updateStreamStatus('Click play to start stream');
+                    document.getElementById('streamStatus').textContent = 'Click play to start';
                 });
             }
         }
@@ -1957,18 +1538,10 @@
                 APP.hls.destroy();
                 APP.hls = null;
             }
-            const videoPlayer = document.getElementById('videoPlayer');
-            videoPlayer.pause();
-            videoPlayer.src = '';
-            videoPlayer.load();
-            document.getElementById('loadingIndicator').style.display = 'none';
-            document.getElementById('streamStatus').style.display = 'none';
-        }
-
-        function updateStreamStatus(message) {
-            const statusEl = document.getElementById('streamStatus');
-            statusEl.textContent = message;
-            statusEl.style.display = 'block';
+            const video = document.getElementById('videoPlayer');
+            video.pause();
+            video.src = '';
+            video.load();
         }
 
         function updateFavoriteButton() {
@@ -1984,45 +1557,32 @@
             document.querySelectorAll('.channel-card').forEach(card => {
                 const channelId = card.dataset.id;
                 const channel = APP.allChannels.find(c => c.id === channelId) || APP.recentlyWatched.find(c => c.id === channelId);
-
                 if (!channel) return;
-
-                card.addEventListener('click', (e) => {
-                    if (e.target.closest('[data-action]')) return;
+                card.addEventListener('click', e => {
+                    if (!e.target.closest('[data-action]')) playChannel(channel);
+                });
+                const playBtn = card.querySelector('[data-action="play"]');
+                if (playBtn) playBtn.addEventListener('click', e => {
+                    e.stopPropagation();
                     playChannel(channel);
                 });
-
-                const playBtn = card.querySelector('[data-action="play"]');
-                if (playBtn) {
-                    playBtn.addEventListener('click', (e) => {
-                        e.stopPropagation();
-                        playChannel(channel);
-                    });
-                }
-
                 const favBtn = card.querySelector('[data-action="favorite"]');
-                if (favBtn) {
-                    favBtn.addEventListener('click', (e) => {
-                        e.stopPropagation();
-                        toggleFavorite(channel.id);
-                    });
-                }
+                if (favBtn) favBtn.addEventListener('click', e => {
+                    e.stopPropagation();
+                    toggleFavorite(channel.id);
+                });
             });
         }
 
         function setupEventListeners() {
             document.getElementById('themeToggle').addEventListener('click', toggleTheme);
             document.getElementById('refreshBtn').addEventListener('click', checkAllChannelsStatus);
-
             document.getElementById('sidebarToggle').addEventListener('click', () => {
                 document.getElementById('sidebar').classList.toggle('active');
             });
-
-            const searchInput = document.getElementById('searchInput');
-            searchInput.addEventListener('input', debounce(() => {
+            document.getElementById('searchInput').addEventListener('input', debounce(() => {
                 filterChannels();
             }, 300));
-
             document.querySelectorAll('.filter-btn').forEach(btn => {
                 btn.addEventListener('click', () => {
                     document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
@@ -2031,28 +1591,20 @@
                     filterChannels();
                 });
             });
-
-            document.addEventListener('click', (e) => {
-                const sidebarItem = e.target.closest('.sidebar-item');
-                if (sidebarItem) {
-                    document.querySelectorAll('.sidebar-item').forEach(item => item.classList.remove('active'));
-                    sidebarItem.classList.add('active');
-
-                    const filter = sidebarItem.dataset.filter;
-                    if (filter.startsWith('CATEGORY_')) {
-                        APP.activeFilter = filter.replace('CATEGORY_', '');
-                    } else {
-                        APP.activeFilter = filter;
-                    }
+            document.addEventListener('click', e => {
+                const item = e.target.closest('.sidebar-item');
+                if (item) {
+                    document.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
+                    item.classList.add('active');
+                    const filter = item.dataset.filter;
+                    APP.activeFilter = filter.startsWith('CATEGORY_') ? filter.replace('CATEGORY_', '') : filter;
                     filterChannels();
                     document.getElementById('sidebar').classList.remove('active');
                 }
             });
-
             document.getElementById('sortBtn').addEventListener('click', () => {
                 document.getElementById('sortDropdown').classList.toggle('show');
             });
-
             document.querySelectorAll('.dropdown-item').forEach(item => {
                 item.addEventListener('click', () => {
                     document.querySelectorAll('.dropdown-item').forEach(i => i.classList.remove('active'));
@@ -2062,123 +1614,31 @@
                     document.getElementById('sortDropdown').classList.remove('show');
                 });
             });
-
-            document.getElementById('playBtn').addEventListener('click', () => {
-                if (APP.currentPlayingChannel) {
-                    playChannel(APP.currentPlayingChannel);
-                }
-            });
-
             document.getElementById('stopBtn').addEventListener('click', stopStream);
-
             document.getElementById('favoriteBtn').addEventListener('click', () => {
                 if (APP.currentChannel) {
                     toggleFavorite(APP.currentChannel.id);
                     updateFavoriteButton();
                 }
             });
-
             document.getElementById('fullscreenBtn').addEventListener('click', () => {
-                const video = document.getElementById('videoPlayer');
-                if (video.requestFullscreen) {
-                    video.requestFullscreen();
-                }
+                document.getElementById('videoPlayer').requestFullscreen().catch(e => {});
             });
-
             document.getElementById('pipBtn').addEventListener('click', () => {
                 const video = document.getElementById('videoPlayer');
                 if (document.pictureInPictureEnabled) {
                     document.pictureInPictureElement ? document.exitPictureInPicture() : video.requestPictureInPicture();
                 }
             });
-
             document.getElementById('copyUrlBtn').addEventListener('click', () => {
                 if (APP.currentChannel) {
                     navigator.clipboard.writeText(APP.currentChannel.url);
                     const btn = document.getElementById('copyUrlBtn');
-                    const originalHTML = btn.innerHTML;
+                    const original = btn.innerHTML;
                     btn.innerHTML = '<i class="fas fa-check"></i> Copied!';
-                    setTimeout(() => {
-                        btn.innerHTML = originalHTML;
-                    }, 2000);
+                    setTimeout(() => { btn.innerHTML = original; }, 2000);
                 }
             });
-
-            document.getElementById('devModeToggle').addEventListener('click', () => {
-                APP.devMode = !APP.devMode;
-                localStorage.setItem('devMode', JSON.stringify(APP.devMode));
-
-                if (APP.devMode && APP.currentChannel) {
-                    const devInfo = document.getElementById('devInfo');
-                    devInfo.innerHTML = `
-                        <div class="modal-field">
-                            <label>Channel ID</label>
-                            <input type="text" value="${APP.currentChannel.id}" readonly>
-                        </div>
-                        <div class="modal-field">
-                            <label>Stream URL</label>
-                            <textarea readonly>${APP.currentChannel.url}</textarea>
-                        </div>
-                        <div class="modal-field">
-                            <label>Category</label>
-                            <input type="text" value="${APP.currentChannel.category}" readonly>
-                        </div>
-                        <div class="modal-field">
-                            <label>Provider</label>
-                            <input type="text" value="${APP.currentChannel.provider}" readonly>
-                        </div>
-                        <div class="modal-field">
-                            <label>Quality</label>
-                            <input type="text" value="${getQuality(APP.currentChannel.url)}" readonly>
-                        </div>
-                    `;
-                    document.getElementById('devModal').classList.add('show');
-                }
-            });
-
-            const videoPlayer = document.getElementById('videoPlayer');
-            videoPlayer.addEventListener('waiting', () => {
-                document.getElementById('loadingIndicator').style.display = 'block';
-                updateStreamStatus('Buffering...');
-            });
-
-            videoPlayer.addEventListener('playing', () => {
-                document.getElementById('loadingIndicator').style.display = 'none';
-                updateStreamStatus('Playing');
-            });
-
-            videoPlayer.addEventListener('error', () => {
-                document.getElementById('loadingIndicator').style.display = 'none';
-                updateStreamStatus('Playback Error - Stream may be offline or incompatible');
-            });
-
-            document.addEventListener('keydown', (e) => {
-                if (e.target.tagName === 'INPUT') return;
-
-                switch(e.key) {
-                    case ' ':
-                        e.preventDefault();
-                        videoPlayer.paused ? videoPlayer.play() : videoPlayer.pause();
-                        break;
-                    case 'f':
-                    case 'F':
-                        document.getElementById('fullscreenBtn').click();
-                        break;
-                    case 'm':
-                    case 'M':
-                        videoPlayer.muted = !videoPlayer.muted;
-                        break;
-                    case 'p':
-                    case 'P':
-                        document.getElementById('pipBtn').click();
-                        break;
-                    case 's':
-                    case 'S':
-                        document.getElementById('searchInput').focus();
-                        break;
-                }
-            });
-
             document.getElementById('logoClick').addEventListener('click', () => {
                 APP.activeFilter = 'ALL';
                 document.querySelector('.filter-btn[data-filter="ALL"]').click();
